@@ -1,12 +1,12 @@
 # 5D AI Automation: Revit (RVT) to Costing & Scheduling
 
-## 🚀 Overview
+##  Overview
 
 This project delivers an end-to-end **5D AI automation pipeline** that transforms Revit (RVT) models into **accurate cost estimates and construction schedules** using n8n workflows. It automates quantity takeoff, cost mapping, and timeline generation—reducing manual effort, errors, and project delays.
 
 ---
 
-## 🔍 Key Features
+##  Key Features
 
 * 🧠 AI-powered quantity extraction from RVT models
 * 💰 Automated cost estimation using mapped cost databases
